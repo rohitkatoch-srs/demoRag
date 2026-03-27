@@ -1,0 +1,1 @@
+This sample project is for utilizing the RAG with Gen AI along with vector DB.
